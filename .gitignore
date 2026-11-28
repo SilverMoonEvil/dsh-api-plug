@@ -1,0 +1,13 @@
+# 运行时与本机数据（不进版本库）
+node_modules/
+api-plug-output/
+plugin-data/
+state.json
+*.log
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

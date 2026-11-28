@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "API plug: image and video models",
+    "description": "Add image and video model suppliers in Settings, including a local ComfyUI that exposes one model through both a text-to-image workflow and an edit/reference-image workflow, then pick the model from the composer and let the agent generate with it. Providers and workflows are stored by this plugin; generated files are written into the session workspace.",
+    "detail": "docs/DETAIL.md"
+  }
+}

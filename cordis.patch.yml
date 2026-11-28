@@ -1,0 +1,7 @@
+# Bundle patch: one Host row owns the provider store, the /api-plug routes and
+# the media tools. The Client module (./client.js) owns the Settings page and
+# the composer model picker, and is discovered through package.json `dsh.client`.
+- insert:
+    - id: api-plug
+      name: '@local/dsh-api-plug'
+      config: {}
